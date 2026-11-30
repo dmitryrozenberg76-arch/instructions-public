@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="448" viewBox="0 0 720 448" role="img" aria-label="Р РµС”СЃС‚СЂР°С†С–СЏ GitHub">
+<rect width="720" height="448" rx="20" fill="#f1f5fa"/>
+<rect x="24" y="22" width="672" height="404" rx="15" fill="#fff" stroke="#c5d2e0"/>
+<path d="M25 61h670" stroke="#c5d2e0"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#172b42">
+<text x="50" y="48" font-size="16" fill="#415a73">github.com/signup</text>
+<text x="50" y="104" font-size="32" font-weight="700">Р РµС”СЃС‚СЂР°С†С–СЏ GitHub</text>
+<rect x="98" y="126" width="570" height="43" rx="8" fill="#f5f9ff" stroke="#829bb9"/>
+<path d="M78 148h20" stroke="#174fa2" stroke-width="3"/>
+<circle cx="62" cy="148" r="17" fill="#174fa2"/>
+<text x="62" y="154" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="115" y="154" font-size="20">Email В· С‚РІРѕСЏ РµР»РµРєС‚СЂРѕРЅРЅР° РїРѕС€С‚Р°</text>
+<rect x="98" y="181" width="570" height="43" rx="8" fill="#f5f9ff" stroke="#829bb9"/>
+<path d="M78 203h20" stroke="#174fa2" stroke-width="3"/>
+<circle cx="62" cy="203" r="17" fill="#174fa2"/>
+<text x="62" y="209" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="115" y="209" font-size="20">Username В· С–РјвЂ™СЏ РєРѕСЂРёСЃС‚СѓРІР°С‡Р°</text>
+<rect x="98" y="236" width="570" height="43" rx="8" fill="#f5f9ff" stroke="#829bb9"/>
+<path d="M78 258h20" stroke="#174fa2" stroke-width="3"/>
+<circle cx="62" cy="258" r="17" fill="#174fa2"/>
+<text x="62" y="264" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="115" y="264" font-size="20">Password В· РїР°СЂРѕР»СЊ</text>
+<rect x="98" y="291" width="570" height="43" rx="8" fill="#f5f9ff" stroke="#829bb9"/>
+<path d="M78 313h20" stroke="#174fa2" stroke-width="3"/>
+<circle cx="62" cy="313" r="17" fill="#174fa2"/>
+<text x="62" y="319" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="115" y="319" font-size="20">Continue В· РґР°Р»С– Р·Р° РїС–РґРєР°Р·РєР°РјРё GitHub</text>
+<rect x="98" y="346" width="570" height="43" rx="8" fill="#f5f9ff" stroke="#829bb9"/>
+<path d="M78 368h20" stroke="#174fa2" stroke-width="3"/>
+<circle cx="62" cy="368" r="17" fill="#174fa2"/>
+<text x="62" y="374" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="115" y="374" font-size="20">Verify email В· РїС–РґС‚РІРµСЂРґСЊ РїРѕС€С‚Сѓ</text>
+</g></svg>
